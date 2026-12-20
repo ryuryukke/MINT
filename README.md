@@ -99,14 +99,12 @@ You can add a custom attack or detector by creating a new directory under `metho
 ## ✍️ Citation
 If you find our code or ideas useful in your research, please cite our work:
 ```
-@misc{koike2025machinetextdetectorsmembership,
-      title={Machine Text Detectors are Membership Inference Attacks}, 
-      author={Ryuto Koike and Liam Dugan and Masahiro Kaneko and Chris Callison-Burch and Naoaki Okazaki},
-      year={2025},
-      eprint={2510.19492},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2510.19492}, 
+@inproceedings{koike2027mint,
+              title={Machine Text Detectors are Membership Inference Attacks},
+              author={Ryuto Koike and Liam Dugan and Masahiro Kaneko and Chris Callison-Burch and Naoaki Okazaki},
+              booktitle={The Fifteenth International Conference on Learning Representations},
+              year={2027},
+              url={https://openreview.net/forum?id=uOkxHAuqYA}
 }
 ```
 
