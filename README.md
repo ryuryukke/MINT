@@ -12,7 +12,7 @@
 </b></i></h3>
 
 ---
-This is the official repository of our ICLR 2027 paper, "[Machine Text Detectors are Membership Inference Attacks](https://openreview.net/forum?id=uOkxHAuqYA)".
+This is the official repository of our [ICLR 2027 paper](https://openreview.net/forum?id=uOkxHAuqYA), "**Machine Text Detectors are Membership Inference Attacks**".
 - We theoretically prove that MIA and machine text detection share the same optimal metric.
 - We empirically demonstrate strong cross-task transferability (ρ ≈ 0.7) across diverse domains and generators.
 - Notably, a machine text detector performs comparably to state-of-the-art MIA on MIA benchmarks.
@@ -22,7 +22,7 @@ These results call for cross-task developments and fair evaluation across both t
 ---
 
 ## 📢 Updates
-- 🎉 Dec 2026: Accepted to ICLR 2027, San Francisco 🇺🇸!
+- 🎉 Dec 2026: Accepted to **ICLR 2027**, San Francisco 🇺🇸!
 - 🎉 May 2026: Accepted to ICML 2026 MemFM Workshop, Seoul 🇰🇷!
 - 🗣️ Feb 2026: Talk invited at Google Research! [[slide](https://docs.google.com/presentation/d/1otEGKUJyw84ANNCQY7dD0OOX7wTLqC558HEE0Hv-x2Q/edit?slide=id.g3c33a3f8a25_0_12#slide=id.g3c33a3f8a25_0_1)]
 
